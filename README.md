@@ -1,2 +1,3 @@
 # coolify-deploy-test
-Simple static site for Coolify deployment test
+
+Static site for Coolify deployment test.
